@@ -112,10 +112,10 @@ var LOGO = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEB
 // ► Pour chaque parfum, ajoute le nom du fichier image dans img (ex : "eclaire.jpg")
 var FEMME=[{n:"Éclaire",img:""},{n:"Kayali 42",img:""},{n:"Kayali Eden",img:""},{n:"Marshmallow",img:""},{n:"Prada",img:""},{n:"Narcisso",img:""},{n:"Miss Dior",img:""},{n:"Pink Baby",img:""}];
 var HOMME=[{n:"Liquid Brun",img:""},{n:"Imagination",img:""},{n:"Sultan 9",img:""}];
-var SAVED=null;
+var SAVED={"brume":[{"n":"Wanted","img":""},{"n":"Brume hypnotic","img":""},{"n":"Kayali 01","img":""},{"n":"Kayali 81","img":""},{"n":"Mix femme","img":""},{"n":"Brume my way","img":""},{"n":"Ultra male","img":""},{"n":"Mix homme","img":""},{"n":"Sauvage","img":""},{"n":"Brume one million","img":""},{"n":"Scandale homme","img":""}],"huile":[],"femme":[{"n":"Kayali 42","img":""},{"n":"Kayali Eden","img":""},{"n":"Marshmallow","img":""},{"n":"Kim k","img":""},{"n":"Soft","img":""},{"n":"Poussière d’or","img":""},{"n":"Baby cat","img":""},{"n":"Hypnotic","img":""},{"n":"My way","img":""},{"n":"Kayali 21","img":""},{"n":"Ambroisie","img":""},{"n":"Coco Chanel","img":""},{"n":"Yara rose","img":""},{"n":"Narcisso poudré","img":""}],"homme":[{"n":"Liquid Brun","img":""},{"n":"Madawi","img":""},{"n":"One million","img":""}]};
 var CAT=ld("sm_cat",null)||SAVED||{brume:[],huile:[],femme:FEMME,homme:HOMME};
 var ALL=[];
-var SAVEDCFG=null;
+var SAVEDCFG={"base":{"brume":2000,"huile":1000,"extrait":3000},"promo":{"on":false,"label":"Promotion","prices":{"brume":1500,"huile":750,"extrait":2500}},"codes":[]};
 var CFG=ld("sm_cfg",null)||SAVEDCFG||{base:{brume:2000,huile:1000,extrait:3000},promo:{on:false,label:"Promotion",prices:{brume:1500,huile:750,extrait:2500}},codes:[]};
 var appCode=null,cmsg="";
 function savecfg(){sv("sm_cfg",CFG)}
