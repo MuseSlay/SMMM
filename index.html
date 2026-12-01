@@ -161,7 +161,7 @@ function normcat(c){c=c||{};["brumeF","brumeH","huileF","huileH"].forEach(functi
 var CAT=normcat(ld("sm_cat",null)||SAVED);
 var TAG={femme:"Extrait de parfum",homme:"Extrait de parfum",brumeF:"Brume",brumeH:"Brume",huileF:"Huile parfumée",huileH:"Huile parfumée",packs:"Pack"};
 var ALL=[];
-var SAVEDCFG={"base":{"brume":2000,"huile":1000,"extrait":3000},"promo":{"on":true,"label":"Promo décembre 🎀","prices":{"brume":1500,"huile":800,"extrait":2500}},"codes":[]};
+var SAVEDCFG={"base":{"brume":2000,"huile":1000,"extrait":3000},"promo":{"on":true,"label":"Promo décembre 🎀","prices":{"brume":1500,"huile":900,"extrait":2500}},"codes":[]};
 var CFG=ld("sm_cfg",null)||SAVEDCFG||{base:{brume:2000,huile:1000,extrait:3000},promo:{on:false,label:"Promotion",prices:{brume:1500,huile:750,extrait:2500}},codes:[]};
 var appCode=null,cmsg="";
 function savecfg(){sv("sm_cfg",CFG)}
